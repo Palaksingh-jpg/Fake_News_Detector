@@ -1,6 +1,5 @@
 # Fake_News_Detector
 A machine learning-based application to classify news articles as fake or real using TF-IDF and Logistic Regression.
-# Fake News Detector
 
 ## Project Overview
 Fake News Detector is a machine learning-based application that predicts whether a news article is likely to be fake or real.
